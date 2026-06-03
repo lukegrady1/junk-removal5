@@ -1,26 +1,63 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Colors — Industrial Integrity palette */
+  --color-primary: #012d1d;
+  --color-primary-container: #1b4332;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #86af99;
+
+  --color-secondary: #615f53;
+  --color-secondary-container: #e4e0d1;
+  --color-on-secondary: #ffffff;
+
+  --color-tertiary: #401b1b;
+  --color-tertiary-container: #5a302f;
+
+  --color-surface: #fcf9f8;
+  --color-surface-dim: #dcd9d9;
+  --color-surface-container: #f0eded;
+  --color-surface-container-high: #eae7e7;
+  --color-surface-container-highest: #e5e2e1;
+
+  --color-on-surface: #1c1b1b;
+  --color-on-surface-variant: #414844;
+
+  --color-outline: #717973;
+  --color-outline-variant: #c1c8c2;
+
+  --color-inverse-surface: #313030;
+  --color-inverse-on-surface: #f3f0ef;
+  --color-inverse-primary: #a5d0b9;
+
+  --color-background: #fcf9f8;
+  --color-on-background: #1c1b1b;
+
+  --color-error: #ba1a1a;
+
+  /* Override / brand shorthand */
+  --color-forest: #1b4332;
+  --color-sand: #d6d2c4;
+  --color-near-black: #1a1a1a;
+
+  /* Fonts */
+  --font-headline: var(--font-hanken-grotesk);
+  --font-body: var(--font-inter);
+
+  /* Spacing */
+  --spacing-section: 120px;
+  --spacing-section-mobile: 64px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+/* Base styles */
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-background);
+  color: var(--color-on-surface);
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+/* Selection */
+::selection {
+  background: var(--color-forest);
+  color: white;
 }
